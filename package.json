@@ -1,0 +1,17 @@
+{
+  "name": "pagina-motosierra",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "verify": "npm test -- --run"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.1",
+    "vitest": "^2.0.5"
+  },
+  "dependencies": {
+    "skills": "^1.5.9"
+  }
+}

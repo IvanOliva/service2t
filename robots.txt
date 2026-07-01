@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://service2t.com.ar/sitemap.xml

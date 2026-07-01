@@ -1,0 +1,12 @@
+# Dependencias (nunca se suben)
+node_modules/
+coverage/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Imágenes master (fuente para regenerar; no se publican en la web)
+images/logo-nuevo.png
+images/hero.png
